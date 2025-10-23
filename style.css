@@ -1,0 +1,254 @@
+html{
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: black;
+    
+}
+
+/*Navigasi*/
+header {
+    background-color: #abdfff; /* Mengubah warna latar belakang header */
+    color: #64c4eb;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    text-align: center;
+    border-radius: 10px;
+    backdrop-filter: blur(100px);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+nav ul li{
+    margin: 0 15px;
+    color: #333;
+}
+
+nav ul li a{
+    color:#333;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a::after{
+    content: "";
+  position: absolute;
+  width: 0%;
+  height: 3px;
+  left: 0;
+  bottom: -5px;
+  background: var(--primary);
+  transition: width 0.4s ease-in-out;
+}
+
+nav ul li a:hover{
+    color: #f4f4f4;
+    
+}
+
+nav li:hover{
+    transform: scale(20px);
+    transition: 0.5s;
+}
+
+/*Beranda*/
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+header p {
+    margin: 0;
+    font-size: 1.2em;
+}
+
+.contact, section {
+    background: #abdfff; /* Mengubah warna latar belakang kontak dan semua bagian (section) */
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 800px;
+}
+
+h2 {
+    color: white;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+    text-shadow: 0 2px 3px black;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+img {
+    display: block;
+    margin: 20px auto;
+    border-radius: 50%;
+    border: 5px solid #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+img:hover{
+    transform: scale(1.1);
+    transition: 0.5s;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem 0;
+    background: #333;
+    color: #fff;
+    margin-top: 20px;
+}
+
+.aboutme{
+    background: #abdfff; /* Mengubah warna latar belakang kontak dan semua bagian (section) */
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 800px;
+}
+
+#beranda{
+    text-align: center;
+}
+
+/*Form Kontak*/
+.form-kontak{
+    max-width: 400px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.form-kontak label{
+    margin: 5px 0 2px;
+}
+
+.form-kontak input,
+.form-kontak textarea{
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid snow;
+    border-radius: 20px;
+}
+
+.form-kontak button{
+    padding: 10px;
+    background: #333;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+}
+
+.form-kontak button:hover{
+    background: #64c4eb;
+}
+
+/* Animasi memudar untuk elemen h1 */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Terapkan animasi pada h1 di bagian #beranda */
+#beranda h1 {
+    animation: fadeIn 2s ease-in-out;
+}
+
+/* Animasi geser dan memudar dari bawah */
+@keyframes slideInUp {
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Terapkan animasi pada semua elemen section */
+.section {
+    animation: slideInUp 1s ease-out;
+}
+
+/* Animasi putaran kecil */
+@keyframes rotateIn {
+    from {
+        transform: rotate(-5deg);
+        opacity: 0;
+    }
+    to {
+        transform: rotate(0deg);
+        opacity: 1;
+    }
+}
+
+/* Terapkan animasi pada img di bagian #beranda */
+#beranda img {
+    animation: rotateIn 1.5s ease-in-out;
+}
+
+.download-cv {
+    text-align: center;
+    padding: 1rem 0;
+    background: #333;
+    color: #fff;
+    border-radius: 15px;
+    margin: 0px 150px 0px 150px;
+
+}
+
+.download-cv a{
+    color : white;
+    text-decoration: none;
+}
+
+.download-cv a::after{
+    content: "";
+  position: absolute;
+  width: 0%;
+  height: 3px;
+  left: 0;
+  bottom: -5px;
+  background: var(--primary);
+  transition: width 0.4s ease-in-out;
+}
+
+.download-cv a:hover{
+    color: #64c4eb;
+}
+
+.download-cv a:hover{
+    transform: scale(20px);
+    transition: 0.5s;
+}
